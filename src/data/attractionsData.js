@@ -1,0 +1,102 @@
+// Detailed Sightseeing Attractions in Pollachi, Valparai, and Anamalai Range
+
+export const ATTRACTIONS_DATA = [
+  {
+    id: "valparai-tea-estates",
+    name: "Valparai Hill Station & Tea Plateaus",
+    distanceFromPollachi: "64 km (approx. 2.5 hrs drive)",
+    altitude: "3,500 ft above sea level",
+    timings: "Open 24 hrs (Checkpost 6:00 AM - 6:00 PM)",
+    category: "Hill Station",
+    image: "https://images.unsplash.com/photo-1596895111956-bf1cf0599ce5?auto=format&fit=crop&w=800&q=80",
+    description: "An unpolluted green paradise tucked in the Anamalai range, famous for its 40 scenic hairpin bends, endless emerald tea slopes, cool mist, and Nilgiri Tahr sightings.",
+    highlights: ["40 Hairpin bends", "Nallamudi Viewpoint", "Balaji Temple", "Sholayar Dam", "Koolangal River"],
+    bestTimeToVisit: "September to May",
+    entryFee: "Forest checkpost vehicle fee ₹50-100",
+    travelerTip: "Start before 7:00 AM from Pollachi to witness clear mist-free valley panoramas from hairpin #4."
+  },
+  {
+    id: "topslip-tiger-reserve",
+    name: "Topslip (Anamalai Tiger Reserve)",
+    distanceFromPollachi: "37 km (approx. 1 hr drive)",
+    altitude: "2,600 ft above sea level",
+    timings: "07:00 AM - 04:00 PM",
+    category: "Wildlife Sanctuary",
+    image: "https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=800&q=80",
+    description: "The core ecotourism zone of Anamalai Tiger Reserve. Renowned for its heritage Kozhikamuthi Elephant Camp, deep-forest van safaris, teak tree plantations, and rich birdlife.",
+    highlights: ["Forest Dept Jungle Safari", "Kozhikamuthi Kumki Elephant Camp", "Medicinal Tree Park", "Nilgiri Langur spotting"],
+    bestTimeToVisit: "October to April",
+    entryFee: "Safari ticket ~₹150/person; Elephant camp ~₹50",
+    travelerTip: "Strict plastic-ban zone. Keep stainless steel water bottles. Safaris are first-come, first-served."
+  },
+  {
+    id: "aliyar-dam-monkey-falls",
+    name: "Aliyar Dam, Park & Monkey Falls",
+    distanceFromPollachi: "24 km (approx. 35 mins drive)",
+    altitude: "950 ft above sea level",
+    timings: "09:00 AM - 06:00 PM",
+    category: "Nature & Waterfalls",
+    image: "https://images.unsplash.com/photo-1589182373726-e4f658ab50f0?auto=format&fit=crop&w=800&q=80",
+    description: "Nestled right at the foot of Valparai hills, Aliyar Dam features manicured lawns, boat rides, aquarium, and the gushing Monkey Falls 5 km upstream.",
+    highlights: ["Monkey Falls mountain cascade", "Aliyar Reservoir boat house", "Children's amusement park", "Canal walkway"],
+    bestTimeToVisit: "Round the year (Waterfalls heavy during & post monsoon)",
+    entryFee: "Dam entry ₹20; Monkey falls entry ₹30",
+    travelerTip: "Be mindful of belongings near Monkey Falls due to active bonnet macaque monkeys."
+  },
+  {
+    id: "parambikulam-tiger-reserve",
+    name: "Parambikulam Tiger Reserve",
+    distanceFromPollachi: "48 km (via Sethumadai & Topslip)",
+    altitude: "2,000 ft above sea level",
+    timings: "07:00 AM - 03:00 PM (Entry)",
+    category: "Eco-Tourism Sanctuary",
+    image: "https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=800&q=80",
+    description: "Located across the Tamil Nadu-Kerala interstate border, Parambikulam is celebrated for its pristine teak canopies, bamboo rafting, and the colossal 450-year-old Kannimara Teak.",
+    highlights: ["Kannimara Teak (Asia's biggest)", "Bamboo Rafting", "Thunakkadavu Dam", "Guided Tribal Safari"],
+    bestTimeToVisit: "September to April",
+    entryFee: "Eco package booked via official eco-tourism counter",
+    travelerTip: "We assist with prior online/counter permits so your family avoids long checkpost delays."
+  },
+  {
+    id: "thirumoorthy-hills",
+    name: "Thirumoorthy Hills & Panchalingam Falls",
+    distanceFromPollachi: "32 km (approx. 50 mins drive)",
+    altitude: "1,200 ft above sea level",
+    timings: "06:00 AM - 06:00 PM",
+    category: "Heritage & Waterfalls",
+    image: "https://images.unsplash.com/photo-1548013146-72479768bbaa?auto=format&fit=crop&w=800&q=80",
+    description: "Famous for the historic Sri Amanalingeswarar Temple where Trinity Gods (Brahma, Vishnu, Shiva) coexist, and the medicinal Panchalingam perennial waterfall.",
+    highlights: ["Sri Amanalingeswarar Temple", "Panchalingam 1.5 km stream trek", "Thirumoorthy Dam garden", "Universal Peace Sanctuary"],
+    bestTimeToVisit: "All year round",
+    entryFee: "Free entry to temple; parking ₹30",
+    travelerTip: "Carry dry clothes if planning to take a refreshing dip in the herbal mineral waters of Panchalingam falls."
+  },
+  {
+    id: "masaniamman-temple",
+    name: "Anaimalai Sri Masaniamman Temple",
+    distanceFromPollachi: "14 km (approx. 20 mins drive)",
+    altitude: "Foothills",
+    timings: "06:00 AM - 08:30 PM",
+    category: "Spiritual Heritage",
+    image: "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800&q=80",
+    description: "One of Tamil Nadu's most revered shrines situated on the banks of Aliyar River. Devotees come to resolve hardships and grind special justice chillies at the holy stone.",
+    highlights: ["Unique 15-foot reclining deity", "Historic Aliyar river bathing ghat", "Friday & Tuesday special pujas"],
+    bestTimeToVisit: "Round the year",
+    entryFee: "Free darshan; Special darshan ₹20-50",
+    travelerTip: "Tuesday and Friday mornings have high footfalls; early morning 7:00 AM darshan is smooth and peaceful."
+  },
+  {
+    id: "kongu-agro-heritage",
+    name: "Pollachi Coconut Groves & Jaggery Pattarai (Samathur)",
+    distanceFromPollachi: "12 km (approx. 15 mins drive)",
+    altitude: "Foothills Agrarian Plains",
+    timings: "08:00 AM - 06:00 PM",
+    category: "Kongu Culture & Agro",
+    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+    description: "Immerse in the true soul of Kongu Nadu. Wander through emerald coconut canopies, watch live sugarcane boiling pans (Pattarai) crafting pure jaggery, and sip naturally sweet tree-fresh Elaneer.",
+    highlights: ["Fresh Pollachi Elaneer tasting", "Live organic jaggery boiling", "Samathur Zamin cinema shoot village", "Traditional thinnai architecture"],
+    bestTimeToVisit: "Round the year (Harvest season Jan-March)",
+    entryFee: "Free entry to village; Elaneer/jaggery at farm rate",
+    travelerTip: "Try warm freshly made organic sugarcane jaggery (நாட்டு சர்க்கரை) right off the cooling pans."
+  }
+];
